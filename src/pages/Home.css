@@ -1,0 +1,518 @@
+/* ESTRUCTURA GENERAL HOME */
+.home-container {
+  width: 100%;
+  min-width: 100%;
+  height: 100%;
+  min-height: 85vh;
+  margin: 0;
+  padding: 0;
+  max-width: none;
+  position: relative;
+  background-color: white;
+  margin-top: 15px;
+}
+
+/* HERO / PORTADA CON VIDEO */
+.hero-cinematic {
+   width: 100%;
+   min-width: 100%;
+  position: relative;
+  height: 100%;
+  min-height: 85vh;
+  overflow: hidden;
+  background: black;
+}
+
+.hero-slide {
+  width: 100%;
+   min-width: 100%;
+  height: 100%;
+   min-height: 85vh;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+}
+
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;  
+  z-index: 0;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    90deg,
+    rgba(0,0,0,0.35) 0%,
+    rgba(0,0,0,0.20) 45%,
+    rgba(0,0,0,0.05) 100% 
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 620px;
+  margin-left: 5%;  
+  color: #fff;
+  animation: heroFade 1.2s ease;
+}
+
+.hero-tag {
+  font-size: 0.75rem;
+  letter-spacing: 4px;
+  opacity: 0.7;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 18px;
+}
+
+.hero-content h1 {
+  font-size: clamp(2.8rem, 4vw, 3.6rem);
+  line-height: 1.05;
+  margin: 18px 0;
+  font-weight: 800;
+}
+
+.hero-content p {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 28px;
+  max-width: 520px;
+}
+
+/* BOTONES HERO */
+.btn-hero {
+  padding: 14px 34px;
+  border-radius: 40px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: 0.3s ease;
+  display: inline-block;
+}
+
+.btn-hero.primary {
+  background: #22c55e;
+  color: #022c22;
+}
+
+.btn-hero.secondary {
+  border: 1px solid rgba(255,255,255,0.6);
+  color: #ffffff;
+}
+
+.btn-hero:hover {
+  transform: translateY(-3px) scale(1.03);
+}
+
+/* MINIATURAS */
+
+.hero-thumbs {
+  position: absolute;
+  bottom: 26px;
+  right: 6%;              
+  display: flex;
+  gap: 16px;
+  z-index: 5;
+}
+
+.hero-thumb {
+  width: 120px;          
+  height: 160px;        
+  border-radius: 18px;
+  background-size: cover;
+  background-position: center;
+  cursor: pointer;
+
+  filter: brightness(0.95);  
+  transition: 0.35s ease;
+
+  box-shadow:
+    0 18px 40px rgba(0,0,0,0.55),
+    inset 0 0 0 1px rgba(255,255,255,0.25);
+}
+
+.hero-thumb:hover {
+    transform: translateY(-6px) scale(1.08);
+  filter: brightness(1.1);
+}
+
+/* Animación texto */
+@keyframes heroFade {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.video-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+/* DESTINOS POPULARES (INICIO) */
+.destinos-populares .section-title {
+  color: #000;
+}
+
+.destinos-populares {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.destinos-populares .destinos-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.destinos-populares .destino-card {
+  background-color: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  width: 250px;
+  text-align: center;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.destinos-populares .destino-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 14px 28px rgba(0,0,0,0.25);
+}
+
+.destinos-populares .destino-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.destinos-populares .descripcion-destino {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: left;
+  text-justify: inter-word;
+}
+
+.destinos-populares .destino-card button {
+  background-color: #008080;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  margin: 5px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.destinos-populares .destino-card button:hover {
+  background-color: #005959;
+}
+
+/* POR QUE ELEGIRNOS */
+.porque-elegirnos {
+  background: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.beneficios {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.beneficio-card {
+  position: relative;
+  background: #ffffff;
+  padding: 40px 35px 40px 70px;
+  border-radius: 18px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+  text-align: left;
+  transition: all 0.35s ease;
+}
+
+.beneficio-icono {
+  font-size: 3rem;
+  color: #0083b0;
+  margin-bottom: 20px;
+}
+
+.beneficio-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.beneficio-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.beneficio-card p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Línea vertical */
+.beneficio-card::after {
+  content: "";
+  position: absolute;
+  left: 32px;
+  top: 20px;
+  bottom: 20px;
+  width: 2px;
+  background: #e0e0e0;
+}
+
+/* Punto */
+.beneficio-card::before {
+  content: "";
+  position: absolute;
+  left: 25px;
+  top: 42px;
+  width: 14px;
+  height: 14px;
+  background: #0083b0;
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* SERVICIOS */
+.servicios {
+  background: white;
+  padding: 120px 20px;
+  text-align: center;
+}
+
+.servicios-subtitle {
+  max-width: 700px;
+  margin: 0 auto 50px;
+  color: #666;
+  font-size: 1rem;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.servicio-card {
+  width: 280px;
+  background: #f9fcff;
+  padding: 30px 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+.servicio-icono {
+  font-size: 3.2rem;
+  color: #0083b0;
+  margin-bottom: 20px;
+}
+
+.servicio-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  color: #222;
+}
+
+.servicio-card p {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.5;
+  text-align: left;
+}
+
+.servicio-card button {
+  background: linear-gradient(135deg, #00b4db, #0083b0);
+  color: white;
+  border: none;
+  padding: 10px 26px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.servicio-card button:hover {
+  background: linear-gradient(135deg, #0083b0, #005f7a);
+  transform: scale(1.05);
+}
+
+/* TESTIMONIOS */
+.testimonios {
+  background: white;
+  padding: 30px 120px 100px;
+  text-align: center;
+}
+
+.testimonios-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 80px;
+  max-width: 900px;
+  margin: 0 auto;
+  margin-top: 80px;
+}
+
+.testimonio {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.testimonio-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  margin-bottom: 20px;
+  border: 3px solid #00b4db;
+}
+
+.testimonio-texto {
+  font-size: 1.05rem;
+  color: #555;
+  font-style: italic;
+  line-height: 1.7;
+  margin-bottom: 12px;
+  max-width: 380px;
+}
+
+.testimonio-nombre {
+  font-weight: 600;
+  color: #003b5c;
+  font-size: 0.95rem;
+}
+
+/* CTA FINAL */
+.cta {
+  background: linear-gradient(135deg, #0083b0, #00b4db);
+  padding: 100px 20px;
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.cta-content {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.cta h2 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.cta p {
+  font-size: 1.1rem;
+  margin-bottom: 35px;
+  opacity: 0.95;
+}
+
+.cta-btn {
+  background: white;
+  color: #0083b0;
+  border: none;
+  padding: 14px 40px;
+  font-size: 1.05rem;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.cta-btn:hover {
+  transform: translateY(-3px);
+  background: #f2f2f2;
+}
+
+/* SUBTÍTULOS UNIFICADOS */
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+
+  font-size: 1.7rem;
+  font-family: 'Nunito', sans-serif;
+   font-weight: 700;   
+  color: #000;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.section-title::before,
+.section-title::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background-color: #000;
+  opacity: 0.7;
+  max-width: 250px;
+}
+
+/* SECCION LOGOTIPOS*/
+.logotipos {
+  padding: 40px 20px;
+  background: white; 
+  margin-bottom: 10px;
+}
+
+.logotipos-content {
+  max-width: 800px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 10px;             
+  align-items: center;
+  justify-items:center;  
+}
+
+.logotipos-img {
+  height: 60px;  
+  width: auto;
+  object-fit: contain;
+  opacity: 0.9;
+}
+.logotipos-img:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s ease;
+}

@@ -1,0 +1,284 @@
+/* RESET Y BASE */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: white;
+  color: #333;
+  line-height: 1.6;
+  font-family: 'Poppins', sans-serif;
+  
+}
+
+/* APP LAYOUT */
+.App {
+  width: 100%;
+}
+
+/* HEADER NAV */
+header {
+  width: 100%;
+  height: 100px;
+  top: 0;
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  z-index: 1000;
+  background-color: white;
+  border-bottom: 1px solid rgba(0,0,0,0.15);
+  box-shadow: 0 4px 18px rgba(0,0,0,0.08);
+}
+
+/* Contenedor interno */
+.header-container {
+  width: 100%;
+  max-width: 1400px;        
+  padding: 0 40px;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Logo */
+.header-logo {
+  max-height: 160px;
+  width: auto;
+  object-fit: contain;
+  cursor: pointer;
+  transition: transform 0.25s ease;
+}
+
+.header-logo:hover {
+  transform: scale(1.03);
+}
+
+/* Navegación */
+header nav {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+/* Links */
+header .header-container nav a {
+  position: relative;
+  color: #222;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.90rem;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+  font-family: 'Montserrat', sans-serif;
+  letter-spacing: 0.6px;
+}
+
+header nav a::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0%;
+  height: 2px;
+  background: #FFFF00;
+  transition: width 0.3s ease;
+}
+
+header nav a:hover::after {
+  width: 100%;
+}
+
+header nav a:hover {
+  color: #1FAA59;
+}
+
+/* RESERVA HEADER BADGE */
+.header-reserva {
+  background: #1FAA59;
+  color: white;
+  padding: 10px 26px;
+  border-radius: 0 0 0 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-left: 150px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.header-reserva:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+}
+
+.reserva-texto {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.9;
+}
+
+.reserva-numero {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+/* HAMBURGER MENU */
+.hamburger{
+  display:none;
+  flex-direction:column;
+  cursor:pointer;
+  gap:5px;
+}
+
+.hamburger span{
+  width:28px;
+  height:3px;
+  background:#222;
+  border-radius:3px;
+  transition:0.3s;
+}
+
+/* ANIMACIÓN */
+.hamburger.active span:nth-child(1){
+  transform:rotate(45deg) translate(5px,5px);
+}
+
+.hamburger.active span:nth-child(2){
+  opacity:0;
+}
+
+.hamburger.active span:nth-child(3){
+  transform:rotate(-45deg) translate(6px,-6px);
+}
+
+/* SECCIONES GENERALES */
+section {
+  padding: 50px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* FOOTER PROFESIONAL */
+.footer {
+  background: #0f172a;
+  color: #e5e7eb;
+  padding: 80px 20px 30px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start; 
+}
+
+.footer-col h3,
+.footer-col h4 {
+   color: white;
+  margin-top: 0;       
+  margin-bottom: 18px;
+}
+
+.footer-siguenos {
+  text-align: center;
+}
+
+.footer-col p {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #cbd5e1;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  color: #cbd5e1;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.footer-col ul li a:hover {
+  color: #38bdf8;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 30px;
+  margin-top: 10px;
+  justify-content: center;
+}
+
+.footer-socials a {
+  color: white;
+  font-size: 1.2rem;
+  background: #1e293b;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  margin-left: 0;
+}
+
+.footer-socials a:hover {
+  background: #38bdf8;
+  color: #0f172a;
+  transform: translateY(-3px);
+}
+
+.footer-bottom {
+  border-top: 1px solid #1e293b;
+  margin-top: 50px;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+/* WHATSAPP FLOAT BUTTON */
+.whatsapp-float {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: #25D366;
+  color: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  z-index: 999;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  background: #1ebe5d;
+}

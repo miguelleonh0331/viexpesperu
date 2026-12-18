@@ -1,0 +1,54 @@
+/* GALERIA */
+.galeria-page {
+  padding: 60px 30px;
+}
+
+.galeria-title {
+  text-align: center;
+  margin-bottom: 50px;
+}
+/* SECCIONES DE DESTINOS */
+.galeria-secciones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.galeria-seccion {
+  background: #ffffff;
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+}
+
+.galeria-seccion-titulo {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #003b5c;
+}
+
+/* GALERIA GRID */
+.galeria-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+}
+
+.galeria-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+  height: 150px;
+}
+
+.galeria-card p {
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: #555;
+  margin-top: 8px;
+  text-align: center;
+  font-style: italic;
+  letter-spacing: 0.3px;
+}

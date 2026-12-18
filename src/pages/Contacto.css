@@ -1,0 +1,144 @@
+/* CONTACTO */
+
+.contacto-page {
+  min-height: 100vh;
+  padding: 80px 20px;
+  background:
+  linear-gradient(rgba(255,255,255,.50), rgba(255,255,255,.50)),
+  url("../assets/fondo-viaje.png");
+  background-size: cover;
+  background-position: center;
+}
+
+/* FRASE */
+.contacto-frase {
+  text-align: center;
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2.3rem, 4vw, 3.2rem);
+  font-weight: 800;
+  color: #0f172a;
+  margin-bottom: 50px;
+}
+
+/* CONTENEDOR PRINCIPAL DEL CONTACTO */
+.contacto-grid {
+  max-width: 780px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+/* FORMULARIO */
+.contacto-form {
+  background: rgba(255,255,255,.85);
+  backdrop-filter: blur(6px);
+  padding: 40px;
+  border-radius: 24px;
+  box-shadow: 0 25px 60px rgba(0,0,0,.15);
+  display: grid;
+  gap: 18px;
+}
+
+/* CAMPO CON ICONO */
+.input-icon {
+  position: relative;
+}
+
+.input-icon span {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+  opacity: .6;
+}
+
+.input-icon input,
+.input-icon textarea {
+  width: 100%;
+  padding: 14px 16px 14px 46px;
+  border-radius: 14px;
+  border: 1px solid #e2e8f0;
+  font-size: 1rem;
+  background: #f8fafc;
+  transition: all .25s ease;
+}
+
+.input-icon input:focus,
+.input-icon textarea:focus {
+  outline: none;
+  border-color: #1faa59;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(31,170,89,.15);
+}
+
+.input-icon textarea {
+  resize: none;
+}
+
+/* TIPOGRAFÍA DE CAMPOS DE FORMULARIO */
+.input-icon input,
+.input-icon textarea {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+/* ESTILO DEL TEXTO DE AYUDA EN LOS CAMPOS */
+.input-icon input::placeholder,
+.input-icon textarea::placeholder {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 400;
+  color: #94a3b8;
+}
+
+/* BOTON */
+.contacto-form .btn-primary {
+  margin-top: 15px;
+  padding: 16px;
+  border-radius: 18px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: .6px;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.contacto-form .btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 15px 35px rgba(0,0,0,.25);
+}
+
+/* MENSAJE DE CONFIRMACIÓN */
+.contacto-alert {
+  text-align: center;
+  font-weight: 700;
+  background: #ecfdf5;
+  color: #065f46;
+  padding: 16px;
+  border-radius: 16px;
+  border: 1px solid #6ee7b7;
+  animation: pop .5s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(.9);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* MAPA */
+.contacto-mapa {
+  background: rgba(255,255,255,.9);
+  backdrop-filter: blur(4px);
+  padding: 26px;
+  border-radius: 22px;
+  box-shadow: 0 18px 40px rgba(0,0,0,.12);
+}

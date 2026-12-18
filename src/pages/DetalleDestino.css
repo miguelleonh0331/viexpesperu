@@ -1,0 +1,332 @@
+/* ESTILOS GENERALES DE LA PÁGINA */
+.detalle-page {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 0;
+   margin-top: 100px;
+}
+
+/* HERO / ENCABEZADO DEL DESTINO */
+.hero-destino {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  background: #043a40;
+  color: white;
+  padding: 90px 0;
+}
+
+.hero-inner {
+  width: 100%;
+  margin: auto;
+  padding-left: 8%;
+  padding-right: 8%;
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  align-items: flex-start;   /* 👈 antes estaba center */
+  gap: 70px;
+  box-sizing: border-box;
+}
+
+.hero-contenido {
+  max-width: 560px;
+  padding-top: 10%;
+}
+
+.breadcrumbs {
+  font-size: .9rem;
+  opacity: .75;
+  margin-bottom: 18px;
+}
+
+.hero-titulo {
+  font-size: clamp(2.3rem, 3.5vw, 3.2rem);
+  line-height: 1.1;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.hero-subtitulo {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  opacity: .9;
+  margin-bottom: 22px;
+}
+
+.hero-rating {
+  font-size: .95rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.hero-imagen img {
+  width: 500px;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 25px 50px rgba(0,0,0,.35);
+}
+
+/* LAYOUT PRINCIPAL */
+.detalle-layout {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 330px;
+  gap: 40px;
+  padding-left: 6%;
+  padding-right: 6%;
+  box-sizing: border-box;
+}
+
+.detalle-left{
+  margin-top:-20px;
+}
+
+/* CONTENIDO DEL DESTINO */
+.detalle-left .card {
+  width: 100%;
+  text-align: left;
+}
+
+.detalle-left h3 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.detalle-left p,
+.detalle-left li {
+  max-width: 72ch; 
+  font-size: 15px;
+  line-height: 1.7;
+  color: #334155;
+}
+
+.titulo-seccion{
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #0f172a;
+  margin-bottom: 14px;
+  margin-top:-20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* ITINERARIO DEL VIAJE */
+.itinerario-section{
+  padding:20px;
+}
+
+.titulo-itinerario{
+  margin-top:40px;
+  margin-bottom:15px;
+  font-size:20px;
+  font-weight:700;
+  border-bottom:1px solid #e5e7eb;
+  padding-bottom:6px;
+}
+
+.itinerario-pro{
+  max-width:72ch;
+  line-height:1.7;
+  font-size:15px;
+}
+
+.dia-itinerario{
+  font-weight:700;
+  font-size:18px;
+  margin-top:20px;
+  margin-bottom:10px;
+  color:#0f172a;
+}
+
+.actividad-itinerario{
+  padding-left:22px;
+  position:relative;
+  margin-bottom:6px;
+  color:#334155;
+}
+
+.actividad-itinerario::before{
+  content:"•";
+  position:absolute;
+  left:8px;
+  color:#22c55e;
+  font-size:18px;
+}
+
+/* LISTAS DE INFORMACIÓN */
+.lista-info,
+.lista-incluye,
+.lista-noincluye,
+.lista-terminos{
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-info li,
+.lista-incluye li,
+.lista-noincluye li,
+.lista-terminos li{
+  position: relative;
+  padding-left: 22px;
+  margin-bottom: 6px;
+}
+
+.lista-info li::before,
+.lista-incluye li::before,
+.lista-noincluye li::before,
+.lista-terminos li::before{
+  content: "•";
+  position: absolute;
+  left: 6px;
+  color: #22c55e;
+  font-size: 18px;
+}
+
+.lista-incluye li{
+  color:#065f46;
+}
+
+.lista-noincluye li{
+  color:#991b1b;
+}
+
+/* BLOQUES CON IMAGEN Y TEXTO */
+.bloque-media {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.bloque-media.reverse {
+  grid-template-columns: 0.8fr 1.2fr;
+}
+
+.bloque-media img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+/* SIDEBAR DE RESERVA */
+.detalle-right {
+  position: sticky;
+  top: 20px;
+}
+
+.sidebar-card {
+  background: white;
+  padding: 28px;
+  border-radius: 20px;
+  box-shadow: 0 10px 28px rgba(0,0,0,.12);
+}
+
+.sidebar-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  color: #003b5c;
+}
+
+.precio {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1faa59;
+  margin-bottom: 20px;
+}
+
+.lista-precios{
+  margin:20px 0;
+}
+
+.precio-item{
+  display:flex;
+  justify-content:space-between;
+  padding:6px 0;
+  border-bottom:1px solid #eee;
+  font-size:14px;
+}
+
+/* BOTONES */
+.btn-primary {
+  display: block;
+  text-align: center;
+  background: linear-gradient(135deg, #1faa59, #17924c);
+  color: white;
+  padding: 14px;
+  border-radius: 14px;
+  margin-bottom: 12px;
+  font-weight: 600;
+  transition: .3s ease;
+  text-decoration: none;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  display: block;
+  text-align: center;
+  border: 2px solid #1faa59;
+  color: #1faa59;
+  padding: 14px;
+  border-radius: 14px;
+  transition: .3s ease;
+  text-decoration: none;
+}
+
+.btn-secondary:hover {
+  background: #1faa59;
+  color: white;
+}
+
+/* SECCIÓN DE RESERVAS */
+.reservas-box {
+  grid-column: 1 / -1;
+  margin-top: 80px;
+  padding-top: 40px;
+  border-top: 1px solid #e5e7eb;
+}
+
+.reservas-box h2 {
+  font-size: 1.6rem;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.lista-reservas{
+  list-style: none;
+  margin: 0 !important;
+  padding-left: 0 !important;
+}
+
+.lista-reservas li{
+  margin-left: -205px;
+}
+
+.lista-reservas li::before{
+  content: "✔ ";
+  color: #22c55e;
+}
+
+
+/* GRIDS DE INFORMACIÓN */
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}

@@ -1,0 +1,157 @@
+/* DESTINOS */
+
+.destinos-page {
+  padding: 30px 20px 80px;
+  background: #f8fafc;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* TÍTULO PRINCIPAL DE LA PÁGINA */
+.destinos-title{
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #0f172a;
+  margin: 60px 0 50px;
+  position: relative;
+  margin-top: 20px;
+}
+
+.destinos-title::after{
+  content: "";
+  width: 70px;
+  height: 3px;
+  background: #1faa59;
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 2px;
+}
+
+/* CONTENEDOR DE TARJETAS DE DESTINOS */
+.destinos-page .destinos-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+  max-width: 1100px;
+  margin: 0 auto;
+  margin-top: 20px;
+}
+
+.destinos-page .destino-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  transition: all 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.destinos-page .destino-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 22px 45px rgba(0,0,0,0.15);
+}
+
+.destinos-page .destino-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+}
+
+.destinos-page .destino-card h3 {
+  font-size: 1.2rem;
+  padding: 15px 18px 5px;
+  color: #111;
+}
+
+.destinos-page .descripcion-destino {
+  padding: 0 18px 25px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-align: left;
+  color: #555;
+  font-size: 0.95rem;
+}
+/* BOTONES DE ACCION */
+.destinos-page .botones {
+    margin-top: auto;
+  display: flex;
+  gap: 12px;
+  padding: 12px 18px 18px;
+}
+
+.destinos-page .botones button {
+  flex: 1;
+  border: none;
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.destinos-page .botones button:first-child {
+  background: #003b5c;
+  color: white;
+}
+
+.destinos-page .botones button:last-child {
+  background: #1faa59;
+  color: white;
+}
+
+.destinos-page .botones button:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+}
+
+/* SECCIÓN DE RESERVAS */
+.reservas-box {
+  margin: 70px auto;
+  padding: 40px 35px;
+  max-width: 1100px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, #f8fafc, #eef2f7);
+  box-shadow: 0 14px 35px rgba(0,0,0,0.08);
+}
+
+.reservas-box h2 {
+  margin-bottom: 18px;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.reservas-box ul {
+  margin: 25px auto;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  justify-content: center;
+  max-width: 420px;   
+}
+
+.reservas-box li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 1rem;
+  color: #334155;
+  text-align: justify; 
+}
+
+.reservas-box li span {
+  min-width: 20px;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.reservas-box p {
+  color: #475569;
+  line-height: 1.6;
+}
