@@ -8,16 +8,22 @@ Sitio React para la raíz de https://viexperu.site/. El catálogo está en publi
 3. Configura HTTPS y www en el alojamiento. Para una instalación independiente usa solo esta raíz, sin copiar los alias PHP ni las reglas de proxy del servidor original.
 4. Abre /destinos, recarga /destinos/1, revisa /galeria y /reserva. Verifica que el botón abra el número del negocio sin enviar el mensaje. Si falla, restaura la copia anterior.
 
-## Mantener el código
-Con Git en la carpeta de entrega ejecuta:
-```sh
-git clone Viexperu.bundle viexperu
-cd viexperu
-git remote remove origin
-```
-Crea un repositorio privado vacío en la cuenta del cliente y ejecuta git remote add origin URL_DEL_REPOSITORIO y git push -u origin main. La entrega empieza con una instantánea nueva, sin historial del servidor.
+## Compilar desde GitHub
 
-Para recompilar usa Node.js 22 y npm. Ejecuta npm ci y npm run build. Publica únicamente el contenido de build con su .htaccess. El ZIP ya incluye la versión compilada del servidor. Para desarrollo usa npm start. Se mantiene la opción de compilación original que desactiva el plugin ESLint.
+La fuente pública de Viexperu es una aplicación React independiente de ZynerWABA. Para generar una publicación desde una copia limpia con Node.js 22 y npm, ejecuta
+
+```sh
+git clone https://github.com/miguelleonh0331/viexpesperu.git
+cd viexpesperu
+npm ci
+npm run build
+```
+
+Publica únicamente el contenido de `build/`, incluido `.htaccess` si usas Apache. En Nginx configura el retorno a `/index.html` para las rutas de React. Prueba una recarga directa en `/destinos/1` y `/reserva`. Para desarrollo local usa `npm start`.
+
+## Alcance del catálogo
+
+Los cambios de carpetas, conversaciones, cobros y cupos se mantienen en https://github.com/miguelleonh0331/zynervoxwaba. Publicar esta web no actualiza la base del CRM. Nunca incluyas tokens de Meta, claves de DeepSeek o datos de pasajeros en el código React ni en las variables que se incorporan a la compilación.
 
 Actualiza destinos.json, destinos-destacados.json y destinos/ID.json juntos. Conserva los ID y rutas de fotos. Para cambiar el teléfono busca 51935438935 en src y public/datos. Revisa también redes sociales, sitemap.xml, robots.txt y public/index.html si cambia el dominio.
 
